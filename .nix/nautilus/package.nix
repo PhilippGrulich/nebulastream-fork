@@ -15,8 +15,8 @@ let
   nautilusSrc = pkgs.fetchFromGitHub {
     owner = "nebulastream";
     repo = "nautilus";
-    rev = "5c09229392e58580756de69dd87e1a5998cca12e";
-    hash = "sha256-GHWTcVQJNB7PD4+DqjVTVwJ+O258auj9lUg5UJuo1LE=";
+    rev = "835330cdf2c58dbf0facdf8b57972b838c0380dd";
+    hash = "sha256-Ux8Y5vu1/Gt3xyben7KuPB9ATfjz+NOCmamEMdn2ThE=";
   };
 
   baseBuildInputs = [
